@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "colony-of-care",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3000", "/c/Users/caleb/claudecodegame"],
+      "port": 3000
+    }
+  ]
+}
